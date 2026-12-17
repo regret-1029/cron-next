@@ -1,0 +1,1 @@
+{"bin":{"cron-next":"bin/cron-next.js"},"description":"Zero-dependency CLI that explains a cron expression and previews its next fire times","engines":{"node":">=18"},"license":"MIT","main":"lib/cron.js","name":"cron-next","scripts":{"test":"node --test"},"version":"1.0.0"}
